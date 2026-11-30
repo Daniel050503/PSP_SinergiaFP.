@@ -19,6 +19,13 @@ public class ReceptorLineas_S3 {
             // Arancado el proceso hijo
             Process hijo = constructor.start();
             // Abrir un lector conectado a la salida del hijo
+            //BufferedReader es una herramienta para leer texto, ya sea desde el teclado, un archivo
+            // o la comunicación entre procesos.
+            //InputStreamReader actúa como un traductor:
+            //  - Recibe bytes.
+            //  - Los convierte en caracteres.
+            //  - Utiliza UTF-8 para interpretar correctamente esos bytes.
+
             try(BufferedReader lector = new BufferedReader(new InputStreamReader(hijo.getInputStream(), StandardCharsets.UTF_8))) {
 
                 // Guardamos cada linea recibida
@@ -53,4 +60,6 @@ public class ReceptorLineas_S3 {
             System.err.println("Espera interrumpida");
         }
     }
+    //Para guardar el .class --> javac -encoding UTF-8 src/EmisorLineas_S3.java
+    //Necesitamos el .class del hijo para que el padre pueda leer del hijo
 }

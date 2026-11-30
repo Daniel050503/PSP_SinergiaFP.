@@ -1,4 +1,4 @@
-// Este proceso envías varias líneas mediante su salida estándar
+// Este proceso envía varias líneas mediante su salida estándar
 public class EmisorLineas_S3 {
     //Punto de entrada del proceso hijo
     public static void main(String[] args) {

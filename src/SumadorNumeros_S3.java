@@ -16,6 +16,9 @@ public class SumadorNumeros_S3 {
         );
 
         // Mostrar los errores del hijo en la consola
+        //INHERIT significa heredar.
+        //Es decir, le estamos diciendo a Java:
+        //  «Quiero que el proceso hijo utilice el mismo flujo de errores que tiene el proceso padre».
         constructor.redirectError(ProcessBuilder.Redirect.INHERIT);
 
         try {
